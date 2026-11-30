@@ -1,0 +1,79 @@
+{
+  "wilson_by_detector_sampled": {
+    "mislabel": {
+      "rate": 0.2,
+      "low": 0.1183,
+      "high": 0.3178,
+      "n": 60
+    },
+    "tracking_dropout": {
+      "rate": 0.35,
+      "low": 0.2417,
+      "high": 0.4764,
+      "n": 60
+    },
+    "truncated": {
+      "rate": 0.2,
+      "low": 0.1183,
+      "high": 0.3178,
+      "n": 60
+    },
+    "near_duplicate": {
+      "rate": 0.1,
+      "low": 0.0466,
+      "high": 0.2015,
+      "n": 60
+    },
+    "duration_anomaly": {
+      "rate": 0.1333,
+      "low": 0.0691,
+      "high": 0.2417,
+      "n": 60
+    }
+  },
+  "wilson_by_task_full": {
+    "assemble_product": {
+      "rate": 0.2821,
+      "low": 0.1654,
+      "high": 0.4378,
+      "n": 39
+    },
+    "fold_laundry": {
+      "rate": 0.381,
+      "low": 0.25,
+      "high": 0.5319,
+      "n": 42
+    },
+    "make_coffee": {
+      "rate": 0.4667,
+      "low": 0.3293,
+      "high": 0.6092,
+      "n": 45
+    },
+    "sort_items": {
+      "rate": 0.4048,
+      "low": 0.2704,
+      "high": 0.5551,
+      "n": 42
+    },
+    "stock_shelf": {
+      "rate": 0.4286,
+      "low": 0.2798,
+      "high": 0.5914,
+      "n": 35
+    },
+    "wipe_surface": {
+      "rate": 0.3243,
+      "low": 0.1963,
+      "high": 0.4854,
+      "n": 37
+    }
+  },
+  "agreement_bootstrap_ci": {
+    "observed_agreement": 0.7667,
+    "ci_low": 0.6667,
+    "ci_high": 0.8667,
+    "iterations": 1000,
+    "n": 60
+  }
+}

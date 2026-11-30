@@ -1,0 +1,28 @@
+{
+  "synthetic": true,
+  "episodes": 240,
+  "tasks": [
+    "assemble_product",
+    "fold_laundry",
+    "make_coffee",
+    "sort_items",
+    "stock_shelf",
+    "wipe_surface"
+  ],
+  "sites": [
+    "site-home-a",
+    "site-home-b",
+    "site-store",
+    "site-warehouse"
+  ],
+  "demonstrators": 12,
+  "sampled_for_review": 60,
+  "known_defect_counts_from_generator": {
+    "truncated": 29,
+    "duration_anomaly": 19,
+    "near_duplicate": 19,
+    "mislabel": 19,
+    "tracking_dropout": 21
+  },
+  "episodes_with_any_known_defect": 91
+}

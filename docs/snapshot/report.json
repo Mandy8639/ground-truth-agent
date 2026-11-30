@@ -1,0 +1,251 @@
+{
+  "status": "draft",
+  "published": false,
+  "synthetic": true,
+  "title": "Dataset Quality Report \u2014 SYNTHETIC demonstration data",
+  "episodes_total": 240,
+  "sampled_for_review": 60,
+  "agreement": {
+    "overall_percent_agreement": 0.7667,
+    "mean_pairwise_kappa": 0.8044,
+    "pairs": {
+      "ANN-A__ANN-B": {
+        "percent_agreement": 0.9,
+        "cohens_kappa": 0.878706
+      },
+      "ANN-A__ANN-C": {
+        "percent_agreement": 0.8,
+        "cohens_kappa": 0.756839
+      },
+      "ANN-B__ANN-C": {
+        "percent_agreement": 0.816667,
+        "cohens_kappa": 0.777778
+      }
+    },
+    "bootstrap_ci": {
+      "observed_agreement": 0.7667,
+      "ci_low": 0.6667,
+      "ci_high": 0.8667,
+      "iterations": 1000,
+      "n": 60
+    }
+  },
+  "adjudication": {
+    "gold_labels": 60,
+    "disagreements": 14,
+    "rule": "majority vote; label ties broken by highest-reliability annotator (ANN-A)"
+  },
+  "detector_eval_on_sampled_set": {
+    "per_type": {
+      "duration_anomaly": {
+        "tp": 6,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.75,
+        "recall": 1.0
+      },
+      "mislabel": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.9231
+      },
+      "near_duplicate": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "tracking_dropout": {
+        "tp": 21,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "truncated": {
+        "tp": 11,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.9167,
+        "recall": 1.0
+      }
+    },
+    "overall": {
+      "tp": 56,
+      "fp": 3,
+      "fn": 1,
+      "precision": 0.9492,
+      "recall": 0.9825
+    },
+    "episodes_scored": 60
+  },
+  "uncertainty": {
+    "wilson_by_detector_sampled": {
+      "mislabel": {
+        "rate": 0.2,
+        "low": 0.1183,
+        "high": 0.3178,
+        "n": 60
+      },
+      "tracking_dropout": {
+        "rate": 0.35,
+        "low": 0.2417,
+        "high": 0.4764,
+        "n": 60
+      },
+      "truncated": {
+        "rate": 0.2,
+        "low": 0.1183,
+        "high": 0.3178,
+        "n": 60
+      },
+      "near_duplicate": {
+        "rate": 0.1,
+        "low": 0.0466,
+        "high": 0.2015,
+        "n": 60
+      },
+      "duration_anomaly": {
+        "rate": 0.1333,
+        "low": 0.0691,
+        "high": 0.2417,
+        "n": 60
+      }
+    },
+    "wilson_by_task_full": {
+      "assemble_product": {
+        "rate": 0.2821,
+        "low": 0.1654,
+        "high": 0.4378,
+        "n": 39
+      },
+      "fold_laundry": {
+        "rate": 0.381,
+        "low": 0.25,
+        "high": 0.5319,
+        "n": 42
+      },
+      "make_coffee": {
+        "rate": 0.4667,
+        "low": 0.3293,
+        "high": 0.6092,
+        "n": 45
+      },
+      "sort_items": {
+        "rate": 0.4048,
+        "low": 0.2704,
+        "high": 0.5551,
+        "n": 42
+      },
+      "stock_shelf": {
+        "rate": 0.4286,
+        "low": 0.2798,
+        "high": 0.5914,
+        "n": 35
+      },
+      "wipe_surface": {
+        "rate": 0.3243,
+        "low": 0.1963,
+        "high": 0.4854,
+        "n": 37
+      }
+    },
+    "agreement_bootstrap_ci": {
+      "observed_agreement": 0.7667,
+      "ci_low": 0.6667,
+      "ci_high": 0.8667,
+      "iterations": 1000,
+      "n": 60
+    }
+  },
+  "verdicts": [
+    {
+      "scope": "task",
+      "name": "assemble_product",
+      "episodes": 39,
+      "flagged": 11,
+      "flag_rate": 0.2821,
+      "verdict": "acceptable"
+    },
+    {
+      "scope": "task",
+      "name": "fold_laundry",
+      "episodes": 42,
+      "flagged": 16,
+      "flag_rate": 0.381,
+      "verdict": "review"
+    },
+    {
+      "scope": "task",
+      "name": "make_coffee",
+      "episodes": 45,
+      "flagged": 21,
+      "flag_rate": 0.4667,
+      "verdict": "review"
+    },
+    {
+      "scope": "task",
+      "name": "sort_items",
+      "episodes": 42,
+      "flagged": 17,
+      "flag_rate": 0.4048,
+      "verdict": "review"
+    },
+    {
+      "scope": "task",
+      "name": "stock_shelf",
+      "episodes": 35,
+      "flagged": 15,
+      "flag_rate": 0.4286,
+      "verdict": "review"
+    },
+    {
+      "scope": "task",
+      "name": "wipe_surface",
+      "episodes": 37,
+      "flagged": 12,
+      "flag_rate": 0.3243,
+      "verdict": "acceptable"
+    },
+    {
+      "scope": "site",
+      "name": "site-home-a",
+      "episodes": 53,
+      "flagged": 25,
+      "flag_rate": 0.4717,
+      "verdict": "review"
+    },
+    {
+      "scope": "site",
+      "name": "site-home-b",
+      "episodes": 57,
+      "flagged": 23,
+      "flag_rate": 0.4035,
+      "verdict": "review"
+    },
+    {
+      "scope": "site",
+      "name": "site-store",
+      "episodes": 67,
+      "flagged": 23,
+      "flag_rate": 0.3433,
+      "verdict": "acceptable"
+    },
+    {
+      "scope": "site",
+      "name": "site-warehouse",
+      "episodes": 63,
+      "flagged": 21,
+      "flag_rate": 0.3333,
+      "verdict": "acceptable"
+    }
+  ],
+  "recommendation": "HOLD \u2014 tasks/sites with verdict 'review' need remediation before this dataset trains or evaluates a model.",
+  "gate": {
+    "approved": false,
+    "published": false
+  }
+}

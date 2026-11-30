@@ -1,0 +1,34 @@
+{
+  "agreement": {
+    "annotators": [
+      "ANN-A",
+      "ANN-B",
+      "ANN-C"
+    ],
+    "n": 60,
+    "overall_percent_agreement": 0.7667,
+    "mean_pairwise_percent_agreement": 0.8389,
+    "mean_pairwise_kappa": 0.8044,
+    "pairs": {
+      "ANN-A__ANN-B": {
+        "percent_agreement": 0.9,
+        "cohens_kappa": 0.878706
+      },
+      "ANN-A__ANN-C": {
+        "percent_agreement": 0.8,
+        "cohens_kappa": 0.756839
+      },
+      "ANN-B__ANN-C": {
+        "percent_agreement": 0.816667,
+        "cohens_kappa": 0.777778
+      }
+    }
+  },
+  "bootstrap_ci": {
+    "observed_agreement": 0.7667,
+    "ci_low": 0.6667,
+    "ci_high": 0.8667,
+    "iterations": 1000,
+    "n": 60
+  }
+}

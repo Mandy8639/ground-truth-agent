@@ -1,0 +1,681 @@
+{
+  "gold": [
+    {
+      "episode_id": "EP-005",
+      "gold_label": "fold_laundry",
+      "gold_defects": [
+        "near_duplicate"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-009",
+      "gold_label": "assemble_product",
+      "gold_defects": [
+        "truncated"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-012",
+      "gold_label": "sort_items",
+      "gold_defects": [
+        "mislabel"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-016",
+      "gold_label": "stock_shelf",
+      "gold_defects": [
+        "tracking_dropout",
+        "truncated"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-017",
+      "gold_label": "wipe_surface",
+      "gold_defects": [
+        "duration_anomaly",
+        "mislabel"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-020",
+      "gold_label": "fold_laundry",
+      "gold_defects": [
+        "tracking_dropout",
+        "truncated"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-022",
+      "gold_label": "stock_shelf",
+      "gold_defects": [
+        "duration_anomaly",
+        "tracking_dropout"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-025",
+      "gold_label": "make_coffee",
+      "gold_defects": [
+        "tracking_dropout"
+      ],
+      "unanimous": false,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-029",
+      "gold_label": "wipe_surface",
+      "gold_defects": [
+        "mislabel"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-038",
+      "gold_label": "fold_laundry",
+      "gold_defects": [],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-041",
+      "gold_label": "make_coffee",
+      "gold_defects": [
+        "near_duplicate",
+        "tracking_dropout"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-045",
+      "gold_label": "assemble_product",
+      "gold_defects": [
+        "tracking_dropout",
+        "truncated"
+      ],
+      "unanimous": false,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-046",
+      "gold_label": "stock_shelf",
+      "gold_defects": [
+        "mislabel"
+      ],
+      "unanimous": false,
+      "rule": "tie-break: highest-reliability annotator"
+    },
+    {
+      "episode_id": "EP-051",
+      "gold_label": "stock_shelf",
+      "gold_defects": [
+        "mislabel"
+      ],
+      "unanimous": false,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-057",
+      "gold_label": "assemble_product",
+      "gold_defects": [
+        "duration_anomaly",
+        "truncated"
+      ],
+      "unanimous": false,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-062",
+      "gold_label": "fold_laundry",
+      "gold_defects": [],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-068",
+      "gold_label": "fold_laundry",
+      "gold_defects": [
+        "mislabel"
+      ],
+      "unanimous": false,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-073",
+      "gold_label": "make_coffee",
+      "gold_defects": [],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-076",
+      "gold_label": "stock_shelf",
+      "gold_defects": [
+        "tracking_dropout"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-088",
+      "gold_label": "stock_shelf",
+      "gold_defects": [
+        "tracking_dropout"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-090",
+      "gold_label": "sort_items",
+      "gold_defects": [
+        "tracking_dropout"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-093",
+      "gold_label": "assemble_product",
+      "gold_defects": [
+        "duration_anomaly"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-094",
+      "gold_label": "stock_shelf",
+      "gold_defects": [],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-103",
+      "gold_label": "make_coffee",
+      "gold_defects": [
+        "mislabel",
+        "tracking_dropout"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-110",
+      "gold_label": "fold_laundry",
+      "gold_defects": [
+        "mislabel"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-113",
+      "gold_label": "wipe_surface",
+      "gold_defects": [
+        "mislabel"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-120",
+      "gold_label": "sort_items",
+      "gold_defects": [],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-122",
+      "gold_label": "fold_laundry",
+      "gold_defects": [
+        "duration_anomaly",
+        "tracking_dropout"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-123",
+      "gold_label": "assemble_product",
+      "gold_defects": [],
+      "unanimous": false,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-124",
+      "gold_label": "stock_shelf",
+      "gold_defects": [
+        "tracking_dropout"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-125",
+      "gold_label": "wipe_surface",
+      "gold_defects": [
+        "mislabel"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-136",
+      "gold_label": "stock_shelf",
+      "gold_defects": [],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-141",
+      "gold_label": "assemble_product",
+      "gold_defects": [],
+      "unanimous": false,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-146",
+      "gold_label": "fold_laundry",
+      "gold_defects": [
+        "tracking_dropout"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-148",
+      "gold_label": "stock_shelf",
+      "gold_defects": [
+        "tracking_dropout"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-151",
+      "gold_label": "make_coffee",
+      "gold_defects": [],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-160",
+      "gold_label": "stock_shelf",
+      "gold_defects": [],
+      "unanimous": false,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-165",
+      "gold_label": "assemble_product",
+      "gold_defects": [],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-169",
+      "gold_label": "make_coffee",
+      "gold_defects": [
+        "near_duplicate"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-171",
+      "gold_label": "assemble_product",
+      "gold_defects": [
+        "tracking_dropout"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-175",
+      "gold_label": "assemble_product",
+      "gold_defects": [
+        "mislabel",
+        "near_duplicate"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-177",
+      "gold_label": "assemble_product",
+      "gold_defects": [
+        "truncated"
+      ],
+      "unanimous": false,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-189",
+      "gold_label": "assemble_product",
+      "gold_defects": [],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-190",
+      "gold_label": "stock_shelf",
+      "gold_defects": [
+        "truncated"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-191",
+      "gold_label": "wipe_surface",
+      "gold_defects": [],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-192",
+      "gold_label": "sort_items",
+      "gold_defects": [
+        "near_duplicate"
+      ],
+      "unanimous": false,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-193",
+      "gold_label": "make_coffee",
+      "gold_defects": [
+        "duration_anomaly",
+        "mislabel"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-194",
+      "gold_label": "fold_laundry",
+      "gold_defects": [],
+      "unanimous": false,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-202",
+      "gold_label": "make_coffee",
+      "gold_defects": [
+        "mislabel",
+        "near_duplicate"
+      ],
+      "unanimous": false,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-203",
+      "gold_label": "wipe_surface",
+      "gold_defects": [],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-206",
+      "gold_label": "fold_laundry",
+      "gold_defects": [],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-215",
+      "gold_label": "wipe_surface",
+      "gold_defects": [],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-216",
+      "gold_label": "sort_items",
+      "gold_defects": [
+        "tracking_dropout"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-218",
+      "gold_label": "fold_laundry",
+      "gold_defects": [
+        "tracking_dropout",
+        "truncated"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-222",
+      "gold_label": "sort_items",
+      "gold_defects": [
+        "tracking_dropout"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-225",
+      "gold_label": "assemble_product",
+      "gold_defects": [
+        "tracking_dropout"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-226",
+      "gold_label": "stock_shelf",
+      "gold_defects": [
+        "truncated"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-236",
+      "gold_label": "fold_laundry",
+      "gold_defects": [
+        "truncated"
+      ],
+      "unanimous": true,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-238",
+      "gold_label": "stock_shelf",
+      "gold_defects": [
+        "tracking_dropout",
+        "truncated"
+      ],
+      "unanimous": false,
+      "rule": "majority"
+    },
+    {
+      "episode_id": "EP-240",
+      "gold_label": "sort_items",
+      "gold_defects": [],
+      "unanimous": true,
+      "rule": "majority"
+    }
+  ],
+  "disagreements": 14,
+  "total": 60,
+  "log": [
+    {
+      "episode_id": "EP-025",
+      "labels": {
+        "ANN-A": "make_coffee",
+        "ANN-B": "make_coffee",
+        "ANN-C": "stock_shelf"
+      },
+      "gold_label": "make_coffee",
+      "rule": "majority",
+      "tie_broken": false
+    },
+    {
+      "episode_id": "EP-045",
+      "labels": {
+        "ANN-A": "assemble_product",
+        "ANN-B": "assemble_product",
+        "ANN-C": "stock_shelf"
+      },
+      "gold_label": "assemble_product",
+      "rule": "majority",
+      "tie_broken": false
+    },
+    {
+      "episode_id": "EP-046",
+      "labels": {
+        "ANN-A": "stock_shelf",
+        "ANN-B": "assemble_product",
+        "ANN-C": "make_coffee"
+      },
+      "gold_label": "stock_shelf",
+      "rule": "tie-break: highest-reliability annotator",
+      "tie_broken": true
+    },
+    {
+      "episode_id": "EP-051",
+      "labels": {
+        "ANN-A": "stock_shelf",
+        "ANN-B": "wipe_surface",
+        "ANN-C": "stock_shelf"
+      },
+      "gold_label": "stock_shelf",
+      "rule": "majority",
+      "tie_broken": false
+    },
+    {
+      "episode_id": "EP-057",
+      "labels": {
+        "ANN-A": "assemble_product",
+        "ANN-B": "wipe_surface",
+        "ANN-C": "assemble_product"
+      },
+      "gold_label": "assemble_product",
+      "rule": "majority",
+      "tie_broken": false
+    },
+    {
+      "episode_id": "EP-068",
+      "labels": {
+        "ANN-A": "make_coffee",
+        "ANN-B": "fold_laundry",
+        "ANN-C": "fold_laundry"
+      },
+      "gold_label": "fold_laundry",
+      "rule": "majority",
+      "tie_broken": false
+    },
+    {
+      "episode_id": "EP-123",
+      "labels": {
+        "ANN-A": "assemble_product",
+        "ANN-B": "assemble_product",
+        "ANN-C": "wipe_surface"
+      },
+      "gold_label": "assemble_product",
+      "rule": "majority",
+      "tie_broken": false
+    },
+    {
+      "episode_id": "EP-141",
+      "labels": {
+        "ANN-A": "assemble_product",
+        "ANN-B": "assemble_product",
+        "ANN-C": "stock_shelf"
+      },
+      "gold_label": "assemble_product",
+      "rule": "majority",
+      "tie_broken": false
+    },
+    {
+      "episode_id": "EP-160",
+      "labels": {
+        "ANN-A": "stock_shelf",
+        "ANN-B": "stock_shelf",
+        "ANN-C": "make_coffee"
+      },
+      "gold_label": "stock_shelf",
+      "rule": "majority",
+      "tie_broken": false
+    },
+    {
+      "episode_id": "EP-177",
+      "labels": {
+        "ANN-A": "assemble_product",
+        "ANN-B": "assemble_product",
+        "ANN-C": "stock_shelf"
+      },
+      "gold_label": "assemble_product",
+      "rule": "majority",
+      "tie_broken": false
+    },
+    {
+      "episode_id": "EP-192",
+      "labels": {
+        "ANN-A": "sort_items",
+        "ANN-B": "sort_items",
+        "ANN-C": "fold_laundry"
+      },
+      "gold_label": "sort_items",
+      "rule": "majority",
+      "tie_broken": false
+    },
+    {
+      "episode_id": "EP-194",
+      "labels": {
+        "ANN-A": "fold_laundry",
+        "ANN-B": "fold_laundry",
+        "ANN-C": "stock_shelf"
+      },
+      "gold_label": "fold_laundry",
+      "rule": "majority",
+      "tie_broken": false
+    },
+    {
+      "episode_id": "EP-202",
+      "labels": {
+        "ANN-A": "fold_laundry",
+        "ANN-B": "make_coffee",
+        "ANN-C": "make_coffee"
+      },
+      "gold_label": "make_coffee",
+      "rule": "majority",
+      "tie_broken": false
+    },
+    {
+      "episode_id": "EP-238",
+      "labels": {
+        "ANN-A": "assemble_product",
+        "ANN-B": "stock_shelf",
+        "ANN-C": "stock_shelf"
+      },
+      "gold_label": "stock_shelf",
+      "rule": "majority",
+      "tie_broken": false
+    }
+  ],
+  "rule": "majority vote; label ties broken by highest-reliability annotator (ANN-A)"
+}

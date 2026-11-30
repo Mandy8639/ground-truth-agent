@@ -1,0 +1,482 @@
+[
+  {
+    "episode_id": "EP-005",
+    "task": "fold_laundry",
+    "capture_site_id": "site-home-a",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.1486,
+    "rationale": "stratified: covers task=fold_laundry at site=site-home-a"
+  },
+  {
+    "episode_id": "EP-009",
+    "task": "assemble_product",
+    "capture_site_id": "site-home-b",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.0802,
+    "rationale": "stratified: covers task=assemble_product at site=site-home-b"
+  },
+  {
+    "episode_id": "EP-012",
+    "task": "sort_items",
+    "capture_site_id": "site-warehouse",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.1576,
+    "rationale": "stratified: covers task=sort_items at site=site-warehouse"
+  },
+  {
+    "episode_id": "EP-016",
+    "task": "stock_shelf",
+    "capture_site_id": "site-home-a",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.3996,
+    "rationale": "uncertainty-directed: uncertainty 0.3996 (tracking 0.376, auto-label confidence 0.8249)"
+  },
+  {
+    "episode_id": "EP-017",
+    "task": "wipe_surface",
+    "capture_site_id": "site-home-b",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.3352,
+    "rationale": "uncertainty-directed: uncertainty 0.3352 (tracking 0.8501, auto-label confidence 0.4794)"
+  },
+  {
+    "episode_id": "EP-020",
+    "task": "fold_laundry",
+    "capture_site_id": "site-warehouse",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.3815,
+    "rationale": "uncertainty-directed: uncertainty 0.3815 (tracking 0.3323, auto-label confidence 0.9047)"
+  },
+  {
+    "episode_id": "EP-022",
+    "task": "stock_shelf",
+    "capture_site_id": "site-store",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.4273,
+    "rationale": "uncertainty-directed: uncertainty 0.4273 (tracking 0.3175, auto-label confidence 0.8279)"
+  },
+  {
+    "episode_id": "EP-025",
+    "task": "make_coffee",
+    "capture_site_id": "site-warehouse",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.3236,
+    "rationale": "uncertainty-directed: uncertainty 0.3236 (tracking 0.4113, auto-label confidence 0.9415)"
+  },
+  {
+    "episode_id": "EP-029",
+    "task": "wipe_surface",
+    "capture_site_id": "site-warehouse",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.2918,
+    "rationale": "uncertainty-directed: uncertainty 0.2918 (tracking 0.7087, auto-label confidence 0.7076)"
+  },
+  {
+    "episode_id": "EP-038",
+    "task": "fold_laundry",
+    "capture_site_id": "site-store",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.2412,
+    "rationale": "stratified: covers task=fold_laundry at site=site-store"
+  },
+  {
+    "episode_id": "EP-041",
+    "task": "make_coffee",
+    "capture_site_id": "site-home-b",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.3721,
+    "rationale": "uncertainty-directed: uncertainty 0.3721 (tracking 0.4299, auto-label confidence 0.826)"
+  },
+  {
+    "episode_id": "EP-045",
+    "task": "assemble_product",
+    "capture_site_id": "site-warehouse",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.3071,
+    "rationale": "uncertainty-directed: uncertainty 0.3071 (tracking 0.4656, auto-label confidence 0.9201)"
+  },
+  {
+    "episode_id": "EP-046",
+    "task": "stock_shelf",
+    "capture_site_id": "site-home-b",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.2966,
+    "rationale": "uncertainty-directed: uncertainty 0.2966 (tracking 0.8173, auto-label confidence 0.5895)"
+  },
+  {
+    "episode_id": "EP-051",
+    "task": "assemble_product",
+    "capture_site_id": "site-home-a",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.3379,
+    "rationale": "uncertainty-directed: uncertainty 0.3379 (tracking 0.8195, auto-label confidence 0.5046)"
+  },
+  {
+    "episode_id": "EP-057",
+    "task": "assemble_product",
+    "capture_site_id": "site-home-a",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.0593,
+    "rationale": "stratified: covers task=assemble_product at site=site-home-a"
+  },
+  {
+    "episode_id": "EP-062",
+    "task": "fold_laundry",
+    "capture_site_id": "site-home-b",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.0423,
+    "rationale": "stratified: covers task=fold_laundry at site=site-home-b"
+  },
+  {
+    "episode_id": "EP-068",
+    "task": "fold_laundry",
+    "capture_site_id": "site-home-b",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.2482,
+    "rationale": "stratified: covers task=fold_laundry at site=site-home-b"
+  },
+  {
+    "episode_id": "EP-073",
+    "task": "make_coffee",
+    "capture_site_id": "site-home-a",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.1042,
+    "rationale": "stratified: covers task=make_coffee at site=site-home-a"
+  },
+  {
+    "episode_id": "EP-076",
+    "task": "stock_shelf",
+    "capture_site_id": "site-home-a",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.4368,
+    "rationale": "uncertainty-directed: uncertainty 0.4368 (tracking 0.2773, auto-label confidence 0.8491)"
+  },
+  {
+    "episode_id": "EP-088",
+    "task": "stock_shelf",
+    "capture_site_id": "site-store",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.3907,
+    "rationale": "uncertainty-directed: uncertainty 0.3907 (tracking 0.2912, auto-label confidence 0.9273)"
+  },
+  {
+    "episode_id": "EP-090",
+    "task": "sort_items",
+    "capture_site_id": "site-home-a",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.3807,
+    "rationale": "uncertainty-directed: uncertainty 0.3807 (tracking 0.4095, auto-label confidence 0.8291)"
+  },
+  {
+    "episode_id": "EP-093",
+    "task": "assemble_product",
+    "capture_site_id": "site-home-a",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.1178,
+    "rationale": "stratified: covers task=assemble_product at site=site-home-a"
+  },
+  {
+    "episode_id": "EP-094",
+    "task": "stock_shelf",
+    "capture_site_id": "site-store",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.0462,
+    "rationale": "stratified: covers task=stock_shelf at site=site-store"
+  },
+  {
+    "episode_id": "EP-103",
+    "task": "make_coffee",
+    "capture_site_id": "site-home-a",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.5067,
+    "rationale": "uncertainty-directed: uncertainty 0.5067 (tracking 0.2413, auto-label confidence 0.7453)"
+  },
+  {
+    "episode_id": "EP-110",
+    "task": "fold_laundry",
+    "capture_site_id": "site-home-a",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.3679,
+    "rationale": "uncertainty-directed: uncertainty 0.3679 (tracking 0.7911, auto-label confidence 0.473)"
+  },
+  {
+    "episode_id": "EP-113",
+    "task": "wipe_surface",
+    "capture_site_id": "site-warehouse",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.2416,
+    "rationale": "stratified: covers task=wipe_surface at site=site-warehouse"
+  },
+  {
+    "episode_id": "EP-120",
+    "task": "sort_items",
+    "capture_site_id": "site-home-b",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.0737,
+    "rationale": "stratified: covers task=sort_items at site=site-home-b"
+  },
+  {
+    "episode_id": "EP-122",
+    "task": "fold_laundry",
+    "capture_site_id": "site-warehouse",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.3533,
+    "rationale": "uncertainty-directed: uncertainty 0.3533 (tracking 0.3944, auto-label confidence 0.8989)"
+  },
+  {
+    "episode_id": "EP-123",
+    "task": "assemble_product",
+    "capture_site_id": "site-home-b",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.0952,
+    "rationale": "stratified: covers task=assemble_product at site=site-home-b"
+  },
+  {
+    "episode_id": "EP-124",
+    "task": "stock_shelf",
+    "capture_site_id": "site-home-b",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.3266,
+    "rationale": "uncertainty-directed: uncertainty 0.3266 (tracking 0.431, auto-label confidence 0.9158)"
+  },
+  {
+    "episode_id": "EP-125",
+    "task": "wipe_surface",
+    "capture_site_id": "site-home-b",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.3111,
+    "rationale": "uncertainty-directed: uncertainty 0.3111 (tracking 0.9075, auto-label confidence 0.4703)"
+  },
+  {
+    "episode_id": "EP-136",
+    "task": "stock_shelf",
+    "capture_site_id": "site-warehouse",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.1279,
+    "rationale": "stratified: covers task=stock_shelf at site=site-warehouse"
+  },
+  {
+    "episode_id": "EP-141",
+    "task": "assemble_product",
+    "capture_site_id": "site-warehouse",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.1987,
+    "rationale": "stratified: covers task=assemble_product at site=site-warehouse"
+  },
+  {
+    "episode_id": "EP-146",
+    "task": "fold_laundry",
+    "capture_site_id": "site-home-b",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.3277,
+    "rationale": "uncertainty-directed: uncertainty 0.3277 (tracking 0.4636, auto-label confidence 0.8809)"
+  },
+  {
+    "episode_id": "EP-148",
+    "task": "stock_shelf",
+    "capture_site_id": "site-warehouse",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.3678,
+    "rationale": "uncertainty-directed: uncertainty 0.3678 (tracking 0.3313, auto-label confidence 0.9332)"
+  },
+  {
+    "episode_id": "EP-151",
+    "task": "make_coffee",
+    "capture_site_id": "site-warehouse",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.0732,
+    "rationale": "stratified: covers task=make_coffee at site=site-warehouse"
+  },
+  {
+    "episode_id": "EP-160",
+    "task": "stock_shelf",
+    "capture_site_id": "site-store",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.4023,
+    "rationale": "uncertainty-directed: uncertainty 0.4023 (tracking 0.4106, auto-label confidence 0.7847)"
+  },
+  {
+    "episode_id": "EP-165",
+    "task": "assemble_product",
+    "capture_site_id": "site-store",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.1579,
+    "rationale": "stratified: covers task=assemble_product at site=site-store"
+  },
+  {
+    "episode_id": "EP-169",
+    "task": "make_coffee",
+    "capture_site_id": "site-home-b",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.1849,
+    "rationale": "stratified: covers task=make_coffee at site=site-home-b"
+  },
+  {
+    "episode_id": "EP-171",
+    "task": "assemble_product",
+    "capture_site_id": "site-home-a",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.3965,
+    "rationale": "uncertainty-directed: uncertainty 0.3965 (tracking 0.3027, auto-label confidence 0.9043)"
+  },
+  {
+    "episode_id": "EP-175",
+    "task": "assemble_product",
+    "capture_site_id": "site-home-a",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.2669,
+    "rationale": "uncertainty-directed: uncertainty 0.2669 (tracking 0.8955, auto-label confidence 0.5707)"
+  },
+  {
+    "episode_id": "EP-177",
+    "task": "assemble_product",
+    "capture_site_id": "site-store",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.0816,
+    "rationale": "stratified: covers task=assemble_product at site=site-store"
+  },
+  {
+    "episode_id": "EP-189",
+    "task": "assemble_product",
+    "capture_site_id": "site-warehouse",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.1275,
+    "rationale": "stratified: covers task=assemble_product at site=site-warehouse"
+  },
+  {
+    "episode_id": "EP-190",
+    "task": "stock_shelf",
+    "capture_site_id": "site-home-a",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.1431,
+    "rationale": "stratified: covers task=stock_shelf at site=site-home-a"
+  },
+  {
+    "episode_id": "EP-191",
+    "task": "wipe_surface",
+    "capture_site_id": "site-home-a",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.1601,
+    "rationale": "stratified: covers task=wipe_surface at site=site-home-a"
+  },
+  {
+    "episode_id": "EP-192",
+    "task": "sort_items",
+    "capture_site_id": "site-home-a",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.1118,
+    "rationale": "stratified: covers task=sort_items at site=site-home-a"
+  },
+  {
+    "episode_id": "EP-193",
+    "task": "make_coffee",
+    "capture_site_id": "site-store",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.0968,
+    "rationale": "stratified: covers task=make_coffee at site=site-store"
+  },
+  {
+    "episode_id": "EP-194",
+    "task": "fold_laundry",
+    "capture_site_id": "site-home-a",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.2032,
+    "rationale": "stratified: covers task=fold_laundry at site=site-home-a"
+  },
+  {
+    "episode_id": "EP-202",
+    "task": "make_coffee",
+    "capture_site_id": "site-home-b",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.3675,
+    "rationale": "uncertainty-directed: uncertainty 0.3675 (tracking 0.7551, auto-label confidence 0.5099)"
+  },
+  {
+    "episode_id": "EP-203",
+    "task": "wipe_surface",
+    "capture_site_id": "site-home-b",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.1662,
+    "rationale": "stratified: covers task=wipe_surface at site=site-home-b"
+  },
+  {
+    "episode_id": "EP-206",
+    "task": "fold_laundry",
+    "capture_site_id": "site-warehouse",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.1058,
+    "rationale": "stratified: covers task=fold_laundry at site=site-warehouse"
+  },
+  {
+    "episode_id": "EP-215",
+    "task": "wipe_surface",
+    "capture_site_id": "site-store",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.0755,
+    "rationale": "stratified: covers task=wipe_surface at site=site-store"
+  },
+  {
+    "episode_id": "EP-216",
+    "task": "sort_items",
+    "capture_site_id": "site-store",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.397,
+    "rationale": "uncertainty-directed: uncertainty 0.397 (tracking 0.2475, auto-label confidence 0.9584)"
+  },
+  {
+    "episode_id": "EP-218",
+    "task": "fold_laundry",
+    "capture_site_id": "site-store",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.4814,
+    "rationale": "uncertainty-directed: uncertainty 0.4814 (tracking 0.2588, auto-label confidence 0.7785)"
+  },
+  {
+    "episode_id": "EP-222",
+    "task": "sort_items",
+    "capture_site_id": "site-warehouse",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.373,
+    "rationale": "uncertainty-directed: uncertainty 0.373 (tracking 0.3347, auto-label confidence 0.9194)"
+  },
+  {
+    "episode_id": "EP-225",
+    "task": "assemble_product",
+    "capture_site_id": "site-home-a",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.2772,
+    "rationale": "uncertainty-directed: uncertainty 0.2772 (tracking 0.4674, auto-label confidence 0.9782)"
+  },
+  {
+    "episode_id": "EP-226",
+    "task": "stock_shelf",
+    "capture_site_id": "site-home-b",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.0802,
+    "rationale": "stratified: covers task=stock_shelf at site=site-home-b"
+  },
+  {
+    "episode_id": "EP-236",
+    "task": "fold_laundry",
+    "capture_site_id": "site-store",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.2859,
+    "rationale": "uncertainty-directed: uncertainty 0.2859 (tracking 0.7591, auto-label confidence 0.669)"
+  },
+  {
+    "episode_id": "EP-238",
+    "task": "stock_shelf",
+    "capture_site_id": "site-home-b",
+    "sampling_kind": "uncertainty",
+    "uncertainty_score": 0.3761,
+    "rationale": "uncertainty-directed: uncertainty 0.3761 (tracking 0.4221, auto-label confidence 0.8257)"
+  },
+  {
+    "episode_id": "EP-240",
+    "task": "sort_items",
+    "capture_site_id": "site-store",
+    "sampling_kind": "stratified",
+    "uncertainty_score": 0.1335,
+    "rationale": "stratified: covers task=sort_items at site=site-store"
+  }
+]

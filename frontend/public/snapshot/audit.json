@@ -1,0 +1,17 @@
+[
+  {
+    "seq": 1,
+    "tool": "build_review_sample",
+    "detail": "60 episodes queued for review"
+  },
+  {
+    "seq": 2,
+    "tool": "run_quality_detectors",
+    "detail": "detectors run on 240 episodes"
+  },
+  {
+    "seq": 3,
+    "tool": "draft_quality_report",
+    "detail": "draft quality report served (not published)"
+  }
+]

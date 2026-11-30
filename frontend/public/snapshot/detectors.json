@@ -1,0 +1,1671 @@
+{
+  "detections": [
+    {
+      "episode_id": "EP-001",
+      "flags": [
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 4 of 6 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-002",
+      "flags": [
+        "duration_anomaly"
+      ],
+      "reasons": {
+        "duration_anomaly": "duration anomaly: 697.8s vs task median 234.8s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-003",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-004",
+      "flags": [
+        "duration_anomaly"
+      ],
+      "reasons": {
+        "duration_anomaly": "duration anomaly: 803.1s vs task median 298.9s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-005",
+      "flags": [
+        "duration_anomaly",
+        "near_duplicate"
+      ],
+      "reasons": {
+        "near_duplicate": "near-duplicate of EP-002: same task/demonstrator/segments, duration within 1%",
+        "duration_anomaly": "duration anomaly: 698.3s vs task median 234.8s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-006",
+      "flags": [
+        "near_duplicate",
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 4 of 6 expected segments",
+        "near_duplicate": "near-duplicate of EP-001: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-007",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-008",
+      "flags": [
+        "near_duplicate",
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 4 of 6 expected segments",
+        "near_duplicate": "near-duplicate of EP-001: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-009",
+      "flags": [
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 7 of 9 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-010",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-011",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-012",
+      "flags": [
+        "mislabel"
+      ],
+      "reasons": {
+        "mislabel": "label noise: auto-label stock_shelf != gold sort_items"
+      }
+    },
+    {
+      "episode_id": "EP-013",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-014",
+      "flags": [
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 3 of 5 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-015",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-016",
+      "flags": [
+        "tracking_dropout",
+        "truncated"
+      ],
+      "reasons": {
+        "tracking_dropout": "tracking dropout: confidence 0.376, min 0.1792 (thresholds 0.6/0.3)",
+        "truncated": "truncated: 4 of 7 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-017",
+      "flags": [
+        "duration_anomaly",
+        "mislabel"
+      ],
+      "reasons": {
+        "mislabel": "label noise: auto-label sort_items != gold wipe_surface",
+        "duration_anomaly": "duration anomaly: 365.0s vs task median 152.1s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-018",
+      "flags": [
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 3 of 6 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-019",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-020",
+      "flags": [
+        "tracking_dropout",
+        "truncated"
+      ],
+      "reasons": {
+        "tracking_dropout": "tracking dropout: confidence 0.3323, min 0.2203 (thresholds 0.6/0.3)",
+        "truncated": "truncated: 3 of 5 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-021",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-022",
+      "flags": [
+        "duration_anomaly",
+        "tracking_dropout"
+      ],
+      "reasons": {
+        "tracking_dropout": "tracking dropout: confidence 0.3175, min 0.2497 (thresholds 0.6/0.3)",
+        "duration_anomaly": "duration anomaly: 840.3s vs task median 298.9s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-023",
+      "flags": [
+        "near_duplicate",
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 3 of 6 expected segments",
+        "near_duplicate": "near-duplicate of EP-018: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-024",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-025",
+      "flags": [
+        "tracking_dropout"
+      ],
+      "reasons": {
+        "tracking_dropout": "tracking dropout: confidence 0.4113, min 0.1774 (thresholds 0.6/0.3)"
+      }
+    },
+    {
+      "episode_id": "EP-026",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-027",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-028",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-029",
+      "flags": [
+        "mislabel"
+      ],
+      "reasons": {
+        "mislabel": "label noise: auto-label make_coffee != gold wipe_surface"
+      }
+    },
+    {
+      "episode_id": "EP-030",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-031",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-032",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-033",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-034",
+      "flags": [
+        "near_duplicate"
+      ],
+      "reasons": {
+        "near_duplicate": "near-duplicate of EP-019: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-035",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-036",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-037",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-038",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-039",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-040",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-041",
+      "flags": [
+        "near_duplicate",
+        "tracking_dropout"
+      ],
+      "reasons": {
+        "tracking_dropout": "tracking dropout: confidence 0.4299, min 0.1279 (thresholds 0.6/0.3)",
+        "near_duplicate": "near-duplicate of EP-037: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-042",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-043",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-044",
+      "flags": [
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 2 of 5 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-045",
+      "flags": [
+        "tracking_dropout",
+        "truncated"
+      ],
+      "reasons": {
+        "tracking_dropout": "tracking dropout: confidence 0.4656, min 0.0948 (thresholds 0.6/0.3)",
+        "truncated": "truncated: 7 of 9 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-046",
+      "flags": [
+        "mislabel"
+      ],
+      "reasons": {
+        "mislabel": "label noise: auto-label fold_laundry != gold stock_shelf"
+      }
+    },
+    {
+      "episode_id": "EP-047",
+      "flags": [
+        "duration_anomaly"
+      ],
+      "reasons": {
+        "duration_anomaly": "duration anomaly: 411.8s vs task median 152.1s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-048",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-049",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-050",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-051",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-052",
+      "flags": [
+        "near_duplicate"
+      ],
+      "reasons": {
+        "near_duplicate": "near-duplicate of EP-040: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-053",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-054",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-055",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-056",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-057",
+      "flags": [
+        "duration_anomaly",
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 6 of 9 expected segments",
+        "duration_anomaly": "duration anomaly: 1060.0s vs task median 409.8s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-058",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-059",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-060",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-061",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-062",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-063",
+      "flags": [
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 7 of 9 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-064",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-065",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-066",
+      "flags": [
+        "duration_anomaly"
+      ],
+      "reasons": {
+        "duration_anomaly": "duration anomaly: 70.1s vs task median 220.9s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-067",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-068",
+      "flags": [
+        "mislabel"
+      ],
+      "reasons": {
+        "mislabel": "label noise: auto-label make_coffee != gold fold_laundry"
+      }
+    },
+    {
+      "episode_id": "EP-069",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-070",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-071",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-072",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-073",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-074",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-075",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-076",
+      "flags": [
+        "tracking_dropout"
+      ],
+      "reasons": {
+        "tracking_dropout": "tracking dropout: confidence 0.2773, min 0.0612 (thresholds 0.6/0.3)"
+      }
+    },
+    {
+      "episode_id": "EP-077",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-078",
+      "flags": [
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 3 of 6 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-079",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-080",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-081",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-082",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-083",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-084",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-085",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-086",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-087",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-088",
+      "flags": [
+        "tracking_dropout"
+      ],
+      "reasons": {
+        "tracking_dropout": "tracking dropout: confidence 0.2912, min 0.1387 (thresholds 0.6/0.3)"
+      }
+    },
+    {
+      "episode_id": "EP-089",
+      "flags": [
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 2 of 4 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-090",
+      "flags": [
+        "tracking_dropout"
+      ],
+      "reasons": {
+        "tracking_dropout": "tracking dropout: confidence 0.4095, min 0.0914 (thresholds 0.6/0.3)"
+      }
+    },
+    {
+      "episode_id": "EP-091",
+      "flags": [
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 4 of 6 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-092",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-093",
+      "flags": [
+        "duration_anomaly"
+      ],
+      "reasons": {
+        "duration_anomaly": "duration anomaly: 95.5s vs task median 409.8s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-094",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-095",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-096",
+      "flags": [
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 3 of 6 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-097",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-098",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-099",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-100",
+      "flags": [
+        "near_duplicate"
+      ],
+      "reasons": {
+        "near_duplicate": "near-duplicate of EP-019: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-101",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-102",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-103",
+      "flags": [
+        "mislabel",
+        "tracking_dropout"
+      ],
+      "reasons": {
+        "mislabel": "label noise: auto-label wipe_surface != gold make_coffee",
+        "tracking_dropout": "tracking dropout: confidence 0.2413, min 0.2391 (thresholds 0.6/0.3)"
+      }
+    },
+    {
+      "episode_id": "EP-104",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-105",
+      "flags": [
+        "near_duplicate"
+      ],
+      "reasons": {
+        "near_duplicate": "near-duplicate of EP-042: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-106",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-107",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-108",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-109",
+      "flags": [
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 3 of 6 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-110",
+      "flags": [
+        "mislabel"
+      ],
+      "reasons": {
+        "mislabel": "label noise: auto-label stock_shelf != gold fold_laundry"
+      }
+    },
+    {
+      "episode_id": "EP-111",
+      "flags": [
+        "near_duplicate",
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 3 of 5 expected segments",
+        "near_duplicate": "near-duplicate of EP-014: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-112",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-113",
+      "flags": [
+        "mislabel"
+      ],
+      "reasons": {
+        "mislabel": "label noise: auto-label make_coffee != gold wipe_surface"
+      }
+    },
+    {
+      "episode_id": "EP-114",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-115",
+      "flags": [
+        "near_duplicate"
+      ],
+      "reasons": {
+        "near_duplicate": "near-duplicate of EP-013: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-116",
+      "flags": [
+        "near_duplicate",
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 3 of 6 expected segments",
+        "near_duplicate": "near-duplicate of EP-109: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-117",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-118",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-119",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-120",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-121",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-122",
+      "flags": [
+        "duration_anomaly",
+        "tracking_dropout"
+      ],
+      "reasons": {
+        "tracking_dropout": "tracking dropout: confidence 0.3944, min 0.1171 (thresholds 0.6/0.3)",
+        "duration_anomaly": "duration anomaly: 87.8s vs task median 234.8s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-123",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-124",
+      "flags": [
+        "tracking_dropout"
+      ],
+      "reasons": {
+        "tracking_dropout": "tracking dropout: confidence 0.431, min 0.15 (thresholds 0.6/0.3)"
+      }
+    },
+    {
+      "episode_id": "EP-125",
+      "flags": [
+        "mislabel"
+      ],
+      "reasons": {
+        "mislabel": "label noise: auto-label assemble_product != gold wipe_surface"
+      }
+    },
+    {
+      "episode_id": "EP-126",
+      "flags": [
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 4 of 6 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-127",
+      "flags": [
+        "near_duplicate"
+      ],
+      "reasons": {
+        "near_duplicate": "near-duplicate of EP-100: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-128",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-129",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-130",
+      "flags": [
+        "duration_anomaly",
+        "near_duplicate"
+      ],
+      "reasons": {
+        "near_duplicate": "near-duplicate of EP-047: same task/demonstrator/segments, duration within 1%",
+        "duration_anomaly": "duration anomaly: 412.2s vs task median 152.1s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-131",
+      "flags": [
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 1 of 4 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-132",
+      "flags": [
+        "duration_anomaly",
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 3 of 6 expected segments",
+        "duration_anomaly": "duration anomaly: 504.4s vs task median 220.9s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-133",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-134",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-135",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-136",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-137",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-138",
+      "flags": [
+        "duration_anomaly"
+      ],
+      "reasons": {
+        "duration_anomaly": "duration anomaly: 76.6s vs task median 220.9s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-139",
+      "flags": [
+        "near_duplicate"
+      ],
+      "reasons": {
+        "near_duplicate": "near-duplicate of EP-032: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-140",
+      "flags": [
+        "duration_anomaly"
+      ],
+      "reasons": {
+        "duration_anomaly": "duration anomaly: 519.0s vs task median 234.8s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-141",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-142",
+      "flags": [
+        "duration_anomaly",
+        "near_duplicate"
+      ],
+      "reasons": {
+        "near_duplicate": "near-duplicate of EP-140: same task/demonstrator/segments, duration within 1%",
+        "duration_anomaly": "duration anomaly: 516.8s vs task median 234.8s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-143",
+      "flags": [
+        "near_duplicate"
+      ],
+      "reasons": {
+        "near_duplicate": "near-duplicate of EP-053: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-144",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-145",
+      "flags": [
+        "near_duplicate"
+      ],
+      "reasons": {
+        "near_duplicate": "near-duplicate of EP-055: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-146",
+      "flags": [
+        "tracking_dropout"
+      ],
+      "reasons": {
+        "tracking_dropout": "tracking dropout: confidence 0.4636, min 0.1511 (thresholds 0.6/0.3)"
+      }
+    },
+    {
+      "episode_id": "EP-147",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-148",
+      "flags": [
+        "tracking_dropout"
+      ],
+      "reasons": {
+        "tracking_dropout": "tracking dropout: confidence 0.3313, min 0.2029 (thresholds 0.6/0.3)"
+      }
+    },
+    {
+      "episode_id": "EP-149",
+      "flags": [
+        "near_duplicate"
+      ],
+      "reasons": {
+        "near_duplicate": "near-duplicate of EP-036: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-150",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-151",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-152",
+      "flags": [
+        "near_duplicate"
+      ],
+      "reasons": {
+        "near_duplicate": "near-duplicate of EP-086: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-153",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-154",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-155",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-156",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-157",
+      "flags": [
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 4 of 6 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-158",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-159",
+      "flags": [
+        "duration_anomaly"
+      ],
+      "reasons": {
+        "duration_anomaly": "duration anomaly: 1014.3s vs task median 409.8s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-160",
+      "flags": [
+        "tracking_dropout"
+      ],
+      "reasons": {
+        "tracking_dropout": "tracking dropout: confidence 0.4106, min 0.1805 (thresholds 0.6/0.3)"
+      }
+    },
+    {
+      "episode_id": "EP-161",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-162",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-163",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-164",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-165",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-166",
+      "flags": [
+        "near_duplicate"
+      ],
+      "reasons": {
+        "near_duplicate": "near-duplicate of EP-148: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-167",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-168",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-169",
+      "flags": [
+        "near_duplicate"
+      ],
+      "reasons": {
+        "near_duplicate": "near-duplicate of EP-019: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-170",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-171",
+      "flags": [
+        "tracking_dropout"
+      ],
+      "reasons": {
+        "tracking_dropout": "tracking dropout: confidence 0.3027, min 0.2038 (thresholds 0.6/0.3)"
+      }
+    },
+    {
+      "episode_id": "EP-172",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-173",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-174",
+      "flags": [
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 3 of 6 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-175",
+      "flags": [
+        "mislabel",
+        "near_duplicate"
+      ],
+      "reasons": {
+        "mislabel": "label noise: auto-label fold_laundry != gold assemble_product",
+        "near_duplicate": "near-duplicate of EP-129: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-176",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-177",
+      "flags": [
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 6 of 9 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-178",
+      "flags": [
+        "near_duplicate"
+      ],
+      "reasons": {
+        "near_duplicate": "near-duplicate of EP-154: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-179",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-180",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-181",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-182",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-183",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-184",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-185",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-186",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-187",
+      "flags": [
+        "duration_anomaly",
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 3 of 6 expected segments",
+        "duration_anomaly": "duration anomaly: 59.1s vs task median 171.3s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-188",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-189",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-190",
+      "flags": [
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 4 of 7 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-191",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-192",
+      "flags": [
+        "near_duplicate"
+      ],
+      "reasons": {
+        "near_duplicate": "near-duplicate of EP-042: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-193",
+      "flags": [
+        "duration_anomaly"
+      ],
+      "reasons": {
+        "duration_anomaly": "duration anomaly: 62.5s vs task median 171.3s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-194",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-195",
+      "flags": [
+        "duration_anomaly"
+      ],
+      "reasons": {
+        "duration_anomaly": "duration anomaly: 119.6s vs task median 409.8s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-196",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-197",
+      "flags": [
+        "duration_anomaly"
+      ],
+      "reasons": {
+        "duration_anomaly": "duration anomaly: 41.5s vs task median 152.1s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-198",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-199",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-200",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-201",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-202",
+      "flags": [
+        "duration_anomaly",
+        "mislabel",
+        "near_duplicate",
+        "truncated"
+      ],
+      "reasons": {
+        "mislabel": "label noise: auto-label sort_items != gold make_coffee",
+        "truncated": "truncated: 3 of 6 expected segments",
+        "near_duplicate": "near-duplicate of EP-187: same task/demonstrator/segments, duration within 1%",
+        "duration_anomaly": "duration anomaly: 59.1s vs task median 171.3s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-203",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-204",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-205",
+      "flags": [
+        "duration_anomaly"
+      ],
+      "reasons": {
+        "duration_anomaly": "duration anomaly: 64.4s vs task median 171.3s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-206",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-207",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-208",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-209",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-210",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-211",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-212",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-213",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-214",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-215",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-216",
+      "flags": [
+        "tracking_dropout"
+      ],
+      "reasons": {
+        "tracking_dropout": "tracking dropout: confidence 0.2475, min 0.1077 (thresholds 0.6/0.3)"
+      }
+    },
+    {
+      "episode_id": "EP-217",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-218",
+      "flags": [
+        "tracking_dropout",
+        "truncated"
+      ],
+      "reasons": {
+        "tracking_dropout": "tracking dropout: confidence 0.2588, min 0.2224 (thresholds 0.6/0.3)",
+        "truncated": "truncated: 3 of 5 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-219",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-220",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-221",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-222",
+      "flags": [
+        "tracking_dropout"
+      ],
+      "reasons": {
+        "tracking_dropout": "tracking dropout: confidence 0.3347, min 0.1056 (thresholds 0.6/0.3)"
+      }
+    },
+    {
+      "episode_id": "EP-223",
+      "flags": [
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 3 of 6 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-224",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-225",
+      "flags": [
+        "tracking_dropout"
+      ],
+      "reasons": {
+        "tracking_dropout": "tracking dropout: confidence 0.4674, min 0.0905 (thresholds 0.6/0.3)"
+      }
+    },
+    {
+      "episode_id": "EP-226",
+      "flags": [
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 4 of 7 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-227",
+      "flags": [
+        "truncated"
+      ],
+      "reasons": {
+        "truncated": "truncated: 1 of 4 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-228",
+      "flags": [
+        "near_duplicate"
+      ],
+      "reasons": {
+        "near_duplicate": "near-duplicate of EP-198: same task/demonstrator/segments, duration within 1%"
+      }
+    },
+    {
+      "episode_id": "EP-229",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-230",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-231",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-232",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-233",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-234",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-235",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-236",
+      "flags": [
+        "mislabel",
+        "truncated"
+      ],
+      "reasons": {
+        "mislabel": "label noise: auto-label wipe_surface != gold fold_laundry",
+        "truncated": "truncated: 3 of 5 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-237",
+      "flags": [],
+      "reasons": {}
+    },
+    {
+      "episode_id": "EP-238",
+      "flags": [
+        "tracking_dropout",
+        "truncated"
+      ],
+      "reasons": {
+        "tracking_dropout": "tracking dropout: confidence 0.4221, min 0.1044 (thresholds 0.6/0.3)",
+        "truncated": "truncated: 5 of 7 expected segments"
+      }
+    },
+    {
+      "episode_id": "EP-239",
+      "flags": [
+        "duration_anomaly"
+      ],
+      "reasons": {
+        "duration_anomaly": "duration anomaly: 407.9s vs task median 152.1s (outside 0.5x-1.8x band)"
+      }
+    },
+    {
+      "episode_id": "EP-240",
+      "flags": [],
+      "reasons": {}
+    }
+  ],
+  "detector_eval_on_sampled_set": {
+    "per_type": {
+      "duration_anomaly": {
+        "tp": 6,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.75,
+        "recall": 1.0
+      },
+      "mislabel": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.9231
+      },
+      "near_duplicate": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "tracking_dropout": {
+        "tp": 21,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "truncated": {
+        "tp": 11,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.9167,
+        "recall": 1.0
+      }
+    },
+    "overall": {
+      "tp": 56,
+      "fp": 3,
+      "fn": 1,
+      "precision": 0.9492,
+      "recall": 0.9825
+    },
+    "episodes_scored": 60
+  }
+}
